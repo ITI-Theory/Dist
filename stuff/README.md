@@ -9,10 +9,12 @@ record; formal records and DOI metadata live in `zenodo/`.
 
 ### `ttheory-cheatsheet.pdf`
 
-A one-page mathematical reference card for the Universal Somatic Field.
-Contains the master field equation, retarded propagator, somatic memory kernel,
-Hopfield energy function, Zoom Operator hierarchy, and Osterwalder–Schrader
-reference points.
+A four-page reference for [T]-Theory: the Gateway booklet, rebuilt from the books at
+each release. Its eight panels: the master field equation; the type-theoretic
+architecture (HoTT, Lean 4); attractor dynamics; the 11D decomposition (M-theory,
+BFSS, Hořava–Witten); the scale map; the key identifications across the domains;
+the clinical framework; and the Lean 4 verification status. It carries the author,
+the licence and the links it needs, so it stands on its own as a download.
 
 Use it as a compact working map. It is not a proof certificate: Lean checks
 named statements under their definitions and axioms, and the current proof
