@@ -1,0 +1,21 @@
+-- Sherlock affidavit: Dist/nlm-max/README.md (ISS-139; frozen in the Dist repo).
+-- Translated from registry/affidavits/dist-nlm-max.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
+
+affidavit "dist-nlm-max" "Dist/nlm-max/README.md" document "DIST"
+  repo "Dist" source "nlm-max/README.md" frozen "92fd183" blob "09e67d3c8773ee00925863ab071233274adbc7ae"
+
+  claim N1
+    quote "Current PDF count: **31 PDFs** — 24 individual papers (P1–P24), 5" lines [6] kind internalCount
+    finding "Dist (ISS-139): 24 + 5 + 1 + 1 = 31 as listed, but nlm-max/ holds 30 PDFs in git and Dist's README says 30: one collection file is gone and this count was not updated"
+    contradicted label kernelVerified
+    template "sum" ["24", "5", "1", "1", "31"]
+    template "ne" ["31", "30"]
+    values ["Dist-NLMMax-PDFs" ↦ "31"]
+    disposition "open"
+
+  claim N2
+    quote "| `03-ttheory-vol1-cosmos-matter.pdf` | [T]-Theory Vol I: Cosmos and Matter | 575 pages |" lines [19] kind crossPaper
+    finding "Dist (ISS-139): Vol I at 575 pages (the three-volume split, as ISSUES.md)"
+    notProvable label sourced
+    values ["TTheory-VolI-Pages" ↦ "575"]
+    disposition "open"

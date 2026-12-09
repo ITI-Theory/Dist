@@ -1,0 +1,13 @@
+-- Sherlock affidavit: Dist/interactive/README.md (ISS-139; frozen in the Dist repo).
+-- Translated from registry/affidavits/dist-interactive.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
+
+affidavit "dist-interactive" "Dist/interactive/README.md" document "DIST"
+  repo "Dist" source "interactive/README.md" frozen "92fd183" blob "4cdbb294dd639e1e0866c637fe5737cb14bd4271"
+
+  claim I1
+    quote "Current public record counts live in `PAPERS.yaml`: 24 papers (P1–P24)," lines [12] kind crossPaper
+    finding "Dist (ISS-139): \"live in PAPERS.yaml\", but the count is copied here, and stale: the registry has 27 papers"
+    contradicted label kernelVerified
+    template "ne" ["24", "27"]
+    values ["Dist-ProgrammePapers" ↦ "24"]
+    disposition "open"

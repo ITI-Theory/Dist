@@ -1,0 +1,13 @@
+-- Sherlock affidavit: Dist/stuff/README.md (ISS-139; frozen in the Dist repo).
+-- Translated from registry/affidavits/dist-stuff.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
+
+affidavit "dist-stuff" "Dist/stuff/README.md" document "DIST"
+  repo "Dist" source "stuff/README.md" frozen "92fd183" blob "5c04d773af38b6981b536b43dafdacf00dce0715"
+
+  claim S1
+    quote "Current distribution counts: 24 papers (P1–P24), datasets" lines [50] kind crossPaper
+    finding "Dist (ISS-139): 24 papers and Vol I 680 pages (1 Oct): the registry now has 27 papers, and Vol I is 575 pages"
+    contradicted label kernelVerified
+    template "ne" ["24", "27"]
+    values ["Dist-ProgrammePapers" ↦ "24"]
+    disposition "open"

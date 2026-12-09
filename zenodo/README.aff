@@ -1,0 +1,14 @@
+-- Sherlock affidavit: Dist/zenodo/README.md (ISS-139; frozen in the Dist repo).
+-- Translated from registry/affidavits/dist-zenodo.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
+
+affidavit "dist-zenodo" "Dist/zenodo/README.md" document "DIST"
+  repo "Dist" source "zenodo/README.md" frozen "92fd183" blob "3935de38c949d31a8d9e0be18769e3e5119bc27a"
+
+  claim Z1
+    quote "The collection includes 25 papers (P1–P25), a paper on the Sherlock checker" lines [116] kind crossPaper
+    finding "Dist (ISS-139): 25 papers and SH1 make 26; the registry has 27 (P26 came after this text)"
+    contradicted label kernelVerified
+    template "sum" ["25", "1", "26"]
+    template "ne" ["26", "27"]
+    values ["Dist-ProgrammePapers" ↦ "26"]
+    disposition "open"
