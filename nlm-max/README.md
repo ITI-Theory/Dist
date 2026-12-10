@@ -3,8 +3,8 @@
 Full PDF corpus for deep research and expert interrogation. For a general
 introduction, use [`nlm-min/`](../nlm-min/) instead.
 
-Current PDF count: **31 PDFs** — 24 individual papers (P1–P24), 5
-collection/volume files, the D2 Lean appendix, and the cheatsheet. Registry
+The PDFs in this folder are listed below: every paper's, the collection and
+volume files, the D2 Lean appendix, and the cheatsheet (the papers: `PAPERS.yaml`). Registry
 datasets are E1, D1, and D2; E1 has no single Dist PDF, and D1 is carried by
 the paper release/omnibus rather than a separate file in this directory.
 
@@ -69,4 +69,4 @@ manual review.
 
 ---
 
-*Updated 2026-10-01: 24 papers · datasets E1/D1/D2 in registry · proof surface hardened; no public claim should say there are zero `sorry`s or that clinical/physical claims are established.*
+*The papers and datasets: `PAPERS.yaml` · proof surface hardened (no real `sorry` since 12 October 2026, axioms remain); no public claim should say the programme is fully verified or that clinical/physical claims are established.*

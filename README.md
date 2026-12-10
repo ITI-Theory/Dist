@@ -88,7 +88,7 @@ Detailed local build and Zenodo form instructions live in `U/PROCESS.md` and
 | Corpus | Files | Rebuild when |
 |---|---|---|
 | **min** | 2 files: paper omnibus + Fractal Thesis | Either omnibus is rebuilt |
-| **max** | 30 PDFs: 24 papers + 4 collection/volume files + D2 + cheatsheet | Any paper, collection, or cheatsheet changes |
+| **max** | every paper's PDF, the collection and volume files, D2 and the cheatsheet | Any paper, collection, or cheatsheet changes |
 
 Datasets in the public registry are E1, D1, and D2. E1 has no single Dist PDF;
 D1 is carried by the paper release/omnibus; D2 is the formal appendix PDF.

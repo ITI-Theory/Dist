@@ -93,7 +93,7 @@ Community URL: https://zenodo.org/communities/iti-theory/settings
 **Short description** (paste into Settings → Short description):
 
 ```
-Universal Somatic Field and [T]-Theory research programme: 25 papers, datasets,
+Universal Somatic Field and [T]-Theory research programme: papers, datasets,
 Lean 4 formal artefacts, simulations, and 15 domain books. Evidence-labelled
 open research by Alistair Johnson · ORCID 0009-0007-2194-0850 · Zurich.
 ```
@@ -113,7 +113,7 @@ methods; clinical, physical, and consciousness claims are explicitly labelled
 as formal checks, model-derived results, simulations, interpretations, or open
 hypotheses.
 
-The collection includes 25 papers (P1–P25), a paper on the Sherlock checker
+The collection includes the programme's papers (P1 onwards, as `PAPERS.yaml` lists them), a paper on the Sherlock checker
 (SH1), datasets and appendices (E1, D1, D2), collected works, an exact 8-qubit statevector simulation (QUANT-EXP-1),
 Lean 4 formal artefacts, and the [T]-Theory Fractal Programme of 15 domain
 books. The Lean files check named statements under their definitions and

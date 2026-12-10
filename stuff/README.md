@@ -49,6 +49,6 @@ Paired with: [`Dist/lulu/01-omnibus-v2.pdf`](https://github.com/ITI-Theory/Dist/
 
 ---
 
-*Updated 2026-10-01. Current distribution counts: 24 papers (P1–P24), datasets
-E1/D1/D2 in the registry, paper omnibus 427 pages, Vol I 680 pages, Vol II
-655 pages.*
+*The distribution's counts (the papers, the datasets E1/D1/D2, the page counts)
+are in `PAPERS.yaml` and the folders' own READMEs (nlm-max, lulu), not copied
+here.*
