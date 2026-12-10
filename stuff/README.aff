@@ -2,12 +2,11 @@
 -- Translated from registry/affidavits/dist-stuff.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
 
 affidavit "dist-stuff" "Dist/stuff/README.md" document "DIST"
-  repo "Dist" source "stuff/README.md" frozen "92fd183" blob "5c04d773af38b6981b536b43dafdacf00dce0715"
+  repo "Dist" source "stuff/README.md" frozen "f38148d" blob "dfdd91a0357e204170a6223f8c0ccf4197e9ca83"
+  written "Copilot: translated on 10 Dec 2026 (ISS-141) from its YAML affidavit, registry/affidavits.OBSOLETE/dist-stuff.yaml"
 
   claim S1
-    quote "Current distribution counts: 24 papers (P1–P24), datasets" lines [50] kind crossPaper
-    finding "Dist (ISS-139): 24 papers and Vol I 680 pages (1 Oct): the registry now has 27 papers, and Vol I is 575 pages"
-    contradicted label kernelVerified
-    template "ne" ["24", "27"]
-    values ["Dist-ProgrammePapers" ↦ "24"]
-    disposition "open"
+    quote "are in `PAPERS.yaml` and the folders' own READMEs (nlm-max, lulu), not copied" lines [52, 53] kind crossPaper
+    finding "Dist (ISS-139): the distribution's counts are PAPERS.yaml's and the folders' own, no longer copied here"
+    consistent label sourced ledger "PAPERS.yaml"
+    fixed "10 Dec (ISS-139, Dist f38148d; it copied 24 papers and Vol I 680 pages from 1 Oct)"

@@ -2,16 +2,14 @@
 -- Translated from registry/affidavits/dist-nlm-max.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
 
 affidavit "dist-nlm-max" "Dist/nlm-max/README.md" document "DIST"
-  repo "Dist" source "nlm-max/README.md" frozen "92fd183" blob "09e67d3c8773ee00925863ab071233274adbc7ae"
+  repo "Dist" source "nlm-max/README.md" frozen "f38148d" blob "526c725c360b3efe849f9ce3a4742376a2ff6f1b"
+  written "Copilot: translated on 10 Dec 2026 (ISS-141) from its YAML affidavit, registry/affidavits.OBSOLETE/dist-nlm-max.yaml"
 
   claim N1
-    quote "Current PDF count: **31 PDFs** — 24 individual papers (P1–P24), 5" lines [6] kind internalCount
-    finding "Dist (ISS-139): 24 + 5 + 1 + 1 = 31 as listed, but nlm-max/ holds 30 PDFs in git and Dist's README says 30: one collection file is gone and this count was not updated"
-    contradicted label kernelVerified
-    template "sum" ["24", "5", "1", "1", "31"]
-    template "ne" ["31", "30"]
-    values ["Dist-NLMMax-PDFs" ↦ "31"]
-    disposition "open"
+    quote "The PDFs in this folder are listed below: every paper's, the collection and" lines [6] kind crossPaper
+    finding "Dist (ISS-139): the folder's PDFs named by kind, the table below their list; the count no longer copied"
+    consistent label sourced ledger "PAPERS.yaml"
+    fixed "10 Dec (ISS-139, Dist f38148d; it read 31 PDFs, 24 papers, while the folder held 30)"
 
   claim N2
     quote "| `03-ttheory-vol1-cosmos-matter.pdf` | [T]-Theory Vol I: Cosmos and Matter | 575 pages |" lines [19] kind crossPaper

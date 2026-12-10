@@ -3,11 +3,12 @@
 
 affidavit "dist-lulu" "Dist/lulu/README.md" document "DIST"
   repo "Dist" source "lulu/README.md" frozen "92fd183" blob "c0d90a1b11c3d821ab8e050760f2895ad39644da"
+  written "Copilot: translated on 10 Dec 2026 (ISS-141) from its YAML affidavit, registry/affidavits.OBSOLETE/dist-lulu.yaml"
 
   claim L1
     quote "Candidates rebuilt in U: paper omnibus 427 pages, Vol I 680 pages, Vol II" lines [59] kind crossPaper
     finding "Dist (ISS-139): Vol I 680 and Vol II 655 pages are the two-volume split's; the three volumes are 575, 506 and 547 pages (nlm-max's README, ISSUES.md): this note is from before the split"
     contradicted label kernelVerified
     template "ne" ["680", "575"]
-    values ["TTheory-VolI-Pages" ↦ "680"]
+    values ["TTheory-VolI-Pages-TwoVolumes" ↦ "680"]
     disposition "open"

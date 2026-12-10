@@ -2,19 +2,17 @@
 -- Translated from registry/affidavits/dist-readme.yaml (ISS-141); the language: sherlock/Affidavits/DSL.lean.
 
 affidavit "dist-readme" "Dist/README.md" document "DIST"
-  repo "Dist" source "README.md" frozen "92fd183" blob "c6277942f15376bca3a9816b85df4cb200ebdc2d"
+  repo "Dist" source "README.md" frozen "f38148d" blob "d075ec0e35dc8e5c05e606f5e1968ff1abeb76f8"
+  written "Copilot: translated on 10 Dec 2026 (ISS-141) from its YAML affidavit, registry/affidavits.OBSOLETE/dist-readme.yaml"
 
   claim D1
-    quote "| **max** | 30 PDFs: 24 papers + 4 collection/volume files + D2 + cheatsheet |" lines [91] kind internalCount
-    finding "Dist's README (ISS-139): 24 + 4 + 1 + 1 = 30, and nlm-max/ holds 30 PDFs in git (counted 27 Nov)"
-    consistent label kernelVerified
-    template "sum" ["24", "4", "1", "1", "30"]
-    template "eq" ["30", "30"]
-    values ["Dist-NLMMax-PDFs" ↦ "30"]
-    disposition "open"
+    quote "| **max** | every paper's PDF, the collection and volume files, D2 and the cheatsheet |" lines [91] kind crossPaper
+    finding "Dist's README (ISS-139): the max set named by kind; its count is the folder's (30 PDFs in git, counted 27 Nov)"
+    consistent label sourced ledger "nlm-max/README.md"
+    fixed "10 Dec (ISS-139, Dist f38148d; it read 30 PDFs: 24 papers + 4 collection/volume files + D2 + cheatsheet)"
 
   claim D2
-    quote "30 PDFs: 24 papers" lines [91] kind crossPaper
+    quote "every paper's PDF, the collection and volume files" lines [91] kind crossPaper
     finding "Dist's README (ISS-139): the NotebookLM max set holds 24 papers; the registry has 27 (P25, P26 and SH1 came later): the set and its README are one release behind (ISS-132: rebuild nlm-max at the release)"
     contradicted label kernelVerified
     template "ne" ["24", "27"]
