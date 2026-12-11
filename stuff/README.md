@@ -26,10 +26,22 @@ surface still includes axioms and `sorry`s as documented in U.
 
 ### `t-theory-sticker.png`
 
-The [T]-Theory sticker design. Suitable for printing as a die-cut sticker
-(recommended: 90×90 mm on white vinyl, or 50 mm circle for laptop use).
+The [T]-Theory sticker: the symbol, `[T]`, and the QR code to https://www.t-theory.org/. Suitable for printing as a
+die-cut sticker (recommended: 90×90 mm on white vinyl, or 50 mm circle for laptop use).
 
 **Download:** [`t-theory-sticker.png`](https://github.com/ITI-Theory/Dist/blob/main/stuff/t-theory-sticker.png)
+
+### The labels (Brother PT-P900Wc, 360 dpi)
+
+- [`t-theory-label-symbol.png`](https://github.com/ITI-Theory/Dist/blob/main/stuff/t-theory-label-symbol.png): the
+  symbol and the code, 32 × 55 mm on 36 mm tape.
+- [`t-theory-label-wordmark.png`](https://github.com/ITI-Theory/Dist/blob/main/stuff/t-theory-label-wordmark.png): the
+  name, `[T]-Theory`, the code and `t-theory.org`, 32 mm wide on 36 mm tape.
+- [`t-theory-label-strip.png`](https://github.com/ITI-Theory/Dist/blob/main/stuff/t-theory-label-strip.png): the name
+  and the address on one line, no code, 18 mm high on 24 mm tape.
+
+In P-touch Editor: Insert, Image. All are made in U from TTLib.Media, the one place for the marks and the codes, and
+every code is checked against it before it comes here.
 
 ---
 
