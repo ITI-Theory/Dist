@@ -163,7 +163,7 @@ P20:
   upload_type: publication
   publication_type: article
   description: >-
-    A scale-invariant Universal Somatic Field architecture in which Green functions are treated as impulse responses across twenty scale levels. The 11-dimensional decomposition is presented as structurally analogous to M-theory compactification under modelling assumptions, not as a derivation from M-theory.
+    A scale-invariant Universal Somatic Field architecture in which Green functions are treated as impulse responses across twenty scale levels. Built bottom up, the 11-dimensional decomposition implements heterotic M-theory's bosonic structure (checked in Lean as an instance), not a derivation from M-theory or a physical equivalence.
   keywords: [Universal Somatic Field, Green function, scale invariance, harmonic oscillator, 11-dimensional model, dimensional decomposition]
   related_identifiers:
     - {identifier: "10.5281/zenodo.20460771", scheme: doi, relation: isPartOf, resource_type: publication}
