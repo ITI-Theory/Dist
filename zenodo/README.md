@@ -54,8 +54,8 @@ print the final DOIs the drafts come first:
 1. `U/bin/zenodo-publish reserve`: an unpublished draft per new record (metadata, no file),
    with a pre-reserved DOI, kept in `zenodo/reserved.yaml`. Nothing is public yet; a draft
    can be deleted on zenodo.org.
-2. `U/bin/zenodo-publish fill-dois`: the concept DOIs into `PAPERS.yaml` (only empty `doi`
-   fields); then `make generate` and the build in U, so the books print them.
+2. `U/bin/zenodo-publish fill-dois`: the concept DOIs into `publishing.yaml` (only empty `doi`
+   fields); then `make generate` (it writes `PAPERS.yaml`) and the build in U, so the books print them.
 3. After UAT acceptance and `make dist`: `U/bin/zenodo-publish create <ids>` fills the reserved
    drafts with their files, and `--publish --yes` publishes them; the new versions as before.
 
@@ -265,7 +265,7 @@ and press Enter — Zenodo will split on commas automatically.
 
 ## After uploading
 
-1. Record the concept DOI and version DOI in `PAPERS.yaml`.
+1. Record the concept DOI and version DOI in `publishing.yaml`, then `make generate` in U (`PAPERS.yaml` is its view).
 2. Update `zenodo/metadata.yaml` if Zenodo normalises fields differently.
 3. Update DOI mirrors in U, `.github`, and `.github-private`.
 4. Re-run the Zenodo audit before closing the issue.

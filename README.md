@@ -19,8 +19,9 @@ This is the canonical operational runbook. Commands run in `U`, but release
 decisions, accepted artefacts, registry metadata, and public distribution are
 owned here in `Dist`.
 
-`PAPERS.yaml` is the master registry. In `U`, adopt it deliberately with
-`make generate`; do not maintain a second hand-written release list.
+`PAPERS.yaml` is the master registry, generated: what each paper and book is comes from U's TTLib, how it is
+published from `publishing.yaml` (DOI, status, files, Lulu), the file to edit. `make generate` in U writes it;
+do not maintain a second hand-written release list.
 
 ### Release board
 
@@ -78,7 +79,8 @@ and artefacts affected.
   first; then NotebookLM UAT, Lulu preview, promotion to Dist, and Zenodo.
 - Zenodo publication should use the scripted path: sandbox first, dry-run by
   default, live only after UAT acceptance and author approval.
-- `PAPERS.yaml` is the registry source for IDs, files, titles, levels, and DOI state.
+- `PAPERS.yaml` is the registry for IDs, files, titles, levels, and DOI state: a view (TTLib's facts and
+  `publishing.yaml`'s), written by `make generate` in U.
 
 Detailed local build and Zenodo form instructions live in `U/PROCESS.md` and
 `zenodo/README.md`; they do not override this sequence.
