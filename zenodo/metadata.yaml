@@ -246,8 +246,8 @@ C2:
   upload_type: publication
   publication_type: book
   description: >-
-    The complete [T]-Theory Fractal Programme: fifteen domain books applying the Universal Somatic Field vocabulary across physics, mathematics, neuroscience, philosophy, complex systems, computing, arts, geophysics, society, economics, law, PPE, clinical psychology, and psychiatry. The collection is a cross-domain research programme with explicit modelling assumptions, not a peer-reviewed validation.
-  keywords: ["[T]-Theory", Fractal Programme, Universal Somatic Field, cross-domain modelling, Green function, research programme]
+    The complete [T]-Theory Fractal Thesis: fifteen domain books applying the Universal Somatic Field vocabulary across physics, mathematics, neuroscience, philosophy, complex systems, computing, arts, geophysics, society, economics, law, PPE, clinical psychology, and psychiatry. The collection is a cross-domain research programme with explicit modelling assumptions, not a peer-reviewed validation.
+  keywords: ["[T]-Theory", Fractal Thesis, Universal Somatic Field, cross-domain modelling, Green function, research programme]
   related_identifiers:
     - {identifier: "10.5281/zenodo.21873942", scheme: doi, relation: isCompiledFrom, resource_type: publication}
 
@@ -255,8 +255,8 @@ C2-vol1:
   upload_type: publication
   publication_type: book
   description: >-
-    Volume I of the [T]-Theory Fractal Programme, Cosmos and Matter, presenting the gateway, physics, mathematics, complex-systems, computing, and geophysics books and their shared Universal Somatic Field vocabulary. It is a synthetic research-programme volume with assumptions and validation limits stated in the source texts.
-  keywords: ["[T]-Theory", Fractal Programme, cosmos, matter, Universal Somatic Field, physics, mathematics]
+    Volume I of the [T]-Theory Fractal Thesis, Cosmos and Matter, presenting the gateway, physics, mathematics, complex-systems, computing, and geophysics books and their shared Universal Somatic Field vocabulary. It is a synthetic research-programme volume with assumptions and validation limits stated in the source texts.
+  keywords: ["[T]-Theory", Fractal Thesis, cosmos, matter, Universal Somatic Field, physics, mathematics]
   related_identifiers:
     - {identifier: "10.5281/zenodo.21873721", scheme: doi, relation: isPartOf, resource_type: publication}
 
@@ -264,8 +264,8 @@ C2-vol2:
   upload_type: publication
   publication_type: book
   description: >-
-    Volume II of the [T]-Theory Fractal Programme, Mind and Body, presenting neuroscience, philosophy, trauma, and rewiring domain books. It is a modelling and interpretation volume, not a peer-reviewed empirical validation.
-  keywords: ["[T]-Theory", Fractal Programme, mind, body, neuroscience, philosophy, trauma]
+    Volume II of the [T]-Theory Fractal Thesis, Mind and Body, presenting neuroscience, philosophy, trauma, and rewiring domain books. It is a modelling and interpretation volume, not a peer-reviewed empirical validation.
+  keywords: ["[T]-Theory", Fractal Thesis, mind, body, neuroscience, philosophy, trauma]
   related_identifiers:
     - {identifier: "10.5281/zenodo.21873721", scheme: doi, relation: isPartOf, resource_type: publication}
 
@@ -273,8 +273,8 @@ C2-vol3:
   upload_type: publication
   publication_type: book
   description: >-
-    Volume III of the [T]-Theory Fractal Programme, Culture and Society, presenting music and the arts, social science, economics, law, PPE, and the closing gateway to Phase 2. It is a modelling and interpretation volume, not a peer-reviewed empirical validation.
-  keywords: ["[T]-Theory", Fractal Programme, culture, society, music, economics, law, PPE]
+    Volume III of the [T]-Theory Fractal Thesis, Culture and Society, presenting music and the arts, social science, economics, law, PPE, and the closing gateway to Phase 2. It is a modelling and interpretation volume, not a peer-reviewed empirical validation.
+  keywords: ["[T]-Theory", Fractal Thesis, culture, society, music, economics, law, PPE]
   related_identifiers:
     - {identifier: "10.5281/zenodo.21873721", scheme: doi, relation: isPartOf, resource_type: publication}
 
@@ -289,103 +289,103 @@ C2-book-01:
   upload_type: publication
   publication_type: book
   description: >-
-    Gateway introduction to the [T]-Theory Fractal Programme and the Universal Somatic Field. Written for generalists, it maps the programme's core vocabulary, scale structure, and modelling status without presenting the framework as peer-reviewed or clinically validated.
-  keywords: ["[T]-Theory", gateway, Universal Somatic Field, introduction, Fractal Programme, popular science]
+    Gateway introduction to the [T]-Theory Fractal Thesis and the Universal Somatic Field. Written for generalists, it maps the programme's core vocabulary, scale structure, and modelling status without presenting the framework as peer-reviewed or clinically validated.
+  keywords: ["[T]-Theory", gateway, Universal Somatic Field, introduction, Fractal Thesis, popular science]
 
 C2-book-02:
   upload_type: publication
   publication_type: book
   description: >-
-    Physics volume of the [T]-Theory Fractal Programme, focused on wave propagation, Green functions, compactification analogies, and field equations. Physical claims are presented as theoretical models and falsifiable hypotheses rather than established derivations from M-theory.
+    Physics book of the [T]-Theory Fractal Thesis, focused on wave propagation, Green functions, compactification analogies, and field equations. Physical claims are presented as theoretical models and falsifiable hypotheses rather than established derivations from M-theory.
   keywords: ["[T]-Theory", physics, Green function, wave propagation, field equations, compactification model]
 
 C2-book-03:
   upload_type: publication
   publication_type: book
   description: >-
-    Complex-systems volume of the [T]-Theory Fractal Programme, treating emergence, criticality, scale invariance, and network dynamics through the Universal Somatic Field vocabulary. Cross-domain scaling is framed as a hypothesis requiring substrate-specific tests.
+    Complex-systems book of the [T]-Theory Fractal Thesis, treating emergence, criticality, scale invariance, and network dynamics through the Universal Somatic Field vocabulary. Cross-domain scaling is framed as a hypothesis requiring substrate-specific tests.
   keywords: ["[T]-Theory", complex systems, emergence, criticality, scale invariance, network dynamics]
 
 C2-book-04:
   upload_type: publication
   publication_type: book
   description: >-
-    Mathematics volume of the [T]-Theory Fractal Programme, focused on type-level structure, formal foundations, and the geometry of feeling. Lean content is described with explicit proof-status limits: accepted declarations may depend on definitions, axioms, imports, and open placeholders.
+    Mathematics book of the [T]-Theory Fractal Thesis, focused on type-level structure, formal foundations, and the geometry of feeling. Lean content is described with explicit proof-status limits: accepted declarations may depend on definitions, axioms, imports, and open placeholders.
   keywords: ["[T]-Theory", mathematics, type theory, Lean 4, formal foundations, Universal Somatic Field]
 
 C2-book-05:
   upload_type: publication
   publication_type: book
   description: >-
-    Neuroscience volume of the [T]-Theory Fractal Programme, modelling nervous-system coordination and cortical electromagnetic-field analogies through the Soma-Field vocabulary. It is a theoretical framework requiring preregistered neurophysiological testing.
+    Neuroscience book of the [T]-Theory Fractal Thesis, modelling nervous-system coordination and cortical electromagnetic-field analogies through the Soma-Field vocabulary. It is a theoretical framework requiring preregistered neurophysiological testing.
   keywords: ["[T]-Theory", neuroscience, cortical fields, somatic field, interoception, neurophysiology]
 
 C2-book-06:
   upload_type: publication
   publication_type: book
   description: >-
-    Philosophy volume of the [T]-Theory Fractal Programme, treating consciousness, effect, and proof as problems in the Universal Somatic Field vocabulary. It presents interpretive and formal proposals, while consciousness identification remains an open empirical and philosophical question.
+    Philosophy book of the [T]-Theory Fractal Thesis, treating consciousness, effect, and proof as problems in the Universal Somatic Field vocabulary. It presents interpretive and formal proposals, while consciousness identification remains an open empirical and philosophical question.
   keywords: ["[T]-Theory", philosophy, consciousness, proof, effect, Universal Somatic Field, neutral monism]
 
 C2-book-07:
   upload_type: publication
   publication_type: book
   description: >-
-    Computing volume of the [T]-Theory Fractal Programme, covering computational models of field propagation, proof kernels, and multi-agent coordination. Formal artefacts are checkable under their assumptions; empirical agent claims remain testable claims.
+    Computing book of the [T]-Theory Fractal Thesis, covering computational models of field propagation, proof kernels, and multi-agent coordination. Formal artefacts are checkable under their assumptions; empirical agent claims remain testable claims.
   keywords: ["[T]-Theory", computing, field propagation, Lean 4, multi-agent systems, verified computing]
 
 C2-book-08:
   upload_type: publication
   publication_type: book
   description: >-
-    Music and arts volume of the [T]-Theory Fractal Programme, modelling affect dynamics, creative expression, and BRECVEMA-style response pathways. The volume is an interpretive and modelling framework; multi-operator empirical replication remains pending.
+    Music and arts book of the [T]-Theory Fractal Thesis, modelling affect dynamics, creative expression, and BRECVEMA-style response pathways. The volume is an interpretive and modelling framework; multi-operator empirical replication remains pending.
   keywords: ["[T]-Theory", music, arts, affect dynamics, BRECVEMA, creative expression]
 
 C2-book-09:
   upload_type: publication
   publication_type: book
   description: >-
-    Clinical psychology volume of the [T]-Theory Fractal Programme, using the Soma-Field as a vocabulary for trauma topology, attractor basins, and therapeutic interpretation. It is not clinical advice and does not claim validated treatment efficacy.
+    Clinical psychology book of the [T]-Theory Fractal Thesis, using the Soma-Field as a vocabulary for trauma topology, attractor basins, and therapeutic interpretation. It is not clinical advice and does not claim validated treatment efficacy.
   keywords: ["[T]-Theory", clinical psychology, trauma, Soma-Field, attractor basin, therapeutic interpretation]
 
 C2-book-10:
   upload_type: publication
   publication_type: book
   description: >-
-    Psychiatry and neurodivergence volume of the [T]-Theory Fractal Programme, applying model operator language to autism, ADHD, trauma, sensory regulation, and clinical interpretation. Diagnostic and therapeutic claims are presented as hypotheses requiring validation.
+    Psychiatry and neurodivergence book of the [T]-Theory Fractal Thesis, applying model operator language to autism, ADHD, trauma, sensory regulation, and clinical interpretation. Diagnostic and therapeutic claims are presented as hypotheses requiring validation.
   keywords: ["[T]-Theory", psychiatry, autism, ADHD, neurodivergence, trauma, clinical model]
 
 C2-book-11:
   upload_type: publication
   publication_type: book
   description: >-
-    Social-science volume of the [T]-Theory Fractal Programme, modelling collective field dynamics, co-regulation, contagion, synchrony, and trust. It treats social propagation as a model subject to agency, confounding, and empirical testing.
+    Social-science book of the [T]-Theory Fractal Thesis, modelling collective field dynamics, co-regulation, contagion, synchrony, and trust. It treats social propagation as a model subject to agency, confounding, and empirical testing.
   keywords: ["[T]-Theory", social science, collective dynamics, co-regulation, synchrony, trust, contagion]
 
 C2-book-12:
   upload_type: publication
   publication_type: book
   description: >-
-    Geophysics volume of the [T]-Theory Fractal Programme, using elastic and geographic Green-function analogies for Earth systems, wave propagation, and landscape memory. Physical analogies are stated with testable seismological and geophysical consequences.
+    Geophysics book of the [T]-Theory Fractal Thesis, using elastic and geographic Green-function analogies for Earth systems, wave propagation, and landscape memory. Physical analogies are stated with testable seismological and geophysical consequences.
   keywords: ["[T]-Theory", geophysics, Green function, seismic waves, Earth systems, landscape memory]
 
 C2-book-13:
   upload_type: publication
   publication_type: book
   description: >-
-    Law volume of the [T]-Theory Fractal Programme, modelling legal systems, precedent, rights, constraints, and norm diffusion through field-theoretic vocabulary. It is an interpretive legal model with case-study validation pending.
+    Law book of the [T]-Theory Fractal Thesis, modelling legal systems, precedent, rights, constraints, and norm diffusion through field-theoretic vocabulary. It is an interpretive legal model with case-study validation pending.
   keywords: ["[T]-Theory", law, legal systems, precedent, norm diffusion, rights, field theory]
 
 C2-book-14:
   upload_type: publication
   publication_type: book
   description: >-
-    PPE volume of the [T]-Theory Fractal Programme, connecting philosophy, politics, and economics through models of mandate, consensus, institutions, and collective decision dynamics. Political and economic claims remain hypotheses for empirical study.
+    PPE book of the [T]-Theory Fractal Thesis, connecting philosophy, politics, and economics through models of mandate, consensus, institutions, and collective decision dynamics. Political and economic claims remain hypotheses for empirical study.
   keywords: ["[T]-Theory", PPE, philosophy, politics, economics, mandate, collective decision]
 
 C2-book-15:
   upload_type: publication
   publication_type: book
   description: >-
-    Economics volume of the [T]-Theory Fractal Programme, modelling markets, equilibria, leverage, liquidity, and transition thresholds using attractor and resolvent language. The volume is a theoretical framework whose economic claims remain open to disconfirmation.
+    Economics book of the [T]-Theory Fractal Thesis, modelling markets, equilibria, leverage, liquidity, and transition thresholds using attractor and resolvent language. The volume is a theoretical framework whose economic claims remain open to disconfirmation.
   keywords: ["[T]-Theory", economics, markets, attractor, equilibrium, liquidity, criticality]

@@ -23,9 +23,9 @@ not started; by author decision, app/Atlas review and NotebookLM UAT come first.
 | File | Contents | Pages | Status |
 |---|---|---:|---|
 | `01-omnibus-v2.pdf` | **The Soma-Field: Collected Works — Second Edition**; paper omnibus for P1–P24 plus datasets/appendix material carried by the collection | 427 | Preview after UAT |
-| `03-ttheory-vol1-cosmos-matter.pdf` | **[T]-Theory Vol I: Cosmos and Matter**; cosmos-and-matter Fractal Programme volume | 575 | Preview after UAT |
-| `04-ttheory-vol2-mind-body.pdf` | **[T]-Theory Vol II: Mind and Body**; mind-and-body Fractal Programme volume | 506 | Preview after UAT |
-| `05-ttheory-vol3-culture-society.pdf` | **[T]-Theory Vol III: Culture and Society**; culture-and-society Fractal Programme volume | 547 | Preview after UAT |
+| `03-ttheory-vol1-cosmos-matter.pdf` | **[T]-Theory Vol I: Cosmos and Matter**; cosmos-and-matter Fractal Thesis volume | 575 | Preview after UAT |
+| `04-ttheory-vol2-mind-body.pdf` | **[T]-Theory Vol II: Mind and Body**; mind-and-body Fractal Thesis volume | 506 | Preview after UAT |
+| `05-ttheory-vol3-culture-society.pdf` | **[T]-Theory Vol III: Culture and Society**; culture-and-society Fractal Thesis volume | 547 | Preview after UAT |
 
 The full Fractal Thesis omnibus is 1,296 pages and is not a Lulu upload under
 the current 800-page gate.

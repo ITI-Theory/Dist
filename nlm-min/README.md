@@ -48,7 +48,7 @@ Soma-Field model, Field-Modulated Hopfield Network (FM-HN), exact 8-qubit
 statevector simulation QUANT-EXP-1, temporal dynamics, formal Lean artefacts,
 cosmology comparisons with Planck 2018, and open validation gaps.
 
-Source 2 (15 Fractal Programme books; 1,296 pages): the same framework read
+Source 2 (15 Fractal Thesis books; 1,296 pages): the same framework read
 across physics, mathematics, neuroscience, philosophy, complex systems,
 computing, music and the arts, geophysics, society, economics, law, PPE,
 trauma, and neurodivergence/psychiatry.

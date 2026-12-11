@@ -115,7 +115,7 @@ hypotheses.
 
 The collection includes the programme's papers (P1 onwards, as `PAPERS.yaml` lists them), a paper on the Sherlock checker
 (SH1), datasets and appendices (E1, D1, D2), collected works, an exact 8-qubit statevector simulation (QUANT-EXP-1),
-Lean 4 formal artefacts, and the [T]-Theory Fractal Programme of 15 domain
+Lean 4 formal artefacts, and the [T]-Theory Fractal Thesis of 15 domain
 books. The Lean files check named statements under their definitions and
 axioms; the proof surface includes declared axioms, each documented. The
 work is public, citable, and falsifiable, but it is not peer reviewed and does
@@ -234,10 +234,10 @@ and press Enter — Zenodo will split on commas automatically.
 | ID | Title | Description | Keywords |
 |---|---|---|---|
 | C1v2 | The Soma-Field: Collected Works — Second Edition | Rebuilt paper omnibus containing the current paper corpus and appendices; 427 pages in the current candidate. | collected works, soma field, Universal Somatic Field, papers, omnibus |
-| C2 | [T]-Theory: The Complete Fractal Programme — Fifteen Domain Books on the Universal Somatic Field | Rebuilt Fractal Thesis collecting the 15 source-owned domain books; current candidate is 1,296 pages. | [T]-Theory, Fractal Programme, domain books, Universal Somatic Field, thesis |
-| C2-vol1 | [T]-Theory Vol I: Cosmos and Matter | Print volume for the cosmos-and-matter Fractal Programme; current candidate is 575 pages. | [T]-Theory, cosmos, matter, Fractal Programme, print volume |
-| C2-vol2 | [T]-Theory Vol II: Mind and Body | Print volume for the mind-and-body Fractal Programme; current candidate is 506 pages. | [T]-Theory, mind, body, Fractal Programme, print volume |
-| C2-vol3 | [T]-Theory Vol III: Culture and Society | Print volume for the culture-and-society Fractal Programme; current candidate is 547 pages. | [T]-Theory, culture, society, Fractal Programme, print volume |
+| C2 | [T]-Theory: The Complete Fractal Thesis — Fifteen Domain Books on the Universal Somatic Field | Rebuilt Fractal Thesis collecting the 15 source-owned domain books; current candidate is 1,296 pages. | [T]-Theory, Fractal Thesis, domain books, Universal Somatic Field, thesis |
+| C2-vol1 | [T]-Theory Vol I: Cosmos and Matter | Print volume for the cosmos-and-matter Fractal Thesis; current candidate is 575 pages. | [T]-Theory, cosmos, matter, Fractal Thesis, print volume |
+| C2-vol2 | [T]-Theory Vol II: Mind and Body | Print volume for the mind-and-body Fractal Thesis; current candidate is 506 pages. | [T]-Theory, mind, body, Fractal Thesis, print volume |
+| C2-vol3 | [T]-Theory Vol III: Culture and Society | Print volume for the culture-and-society Fractal Thesis; current candidate is 547 pages. | [T]-Theory, culture, society, Fractal Thesis, print volume |
 
 ---
 
@@ -245,12 +245,12 @@ and press Enter — Zenodo will split on commas automatically.
 
 | ID | Title | Subtitle | Description | Keywords |
 |---|---|---|---|---|
-| C2-book-01 | [T]-Theory: A Universal Field Theory of Mind, Body, and Cosmos | An Introduction to the Fractal Programme | Popular gateway to the programme and its evidence labels. | gateway, Universal Somatic Field, Fractal Programme, introduction |
+| C2-book-01 | [T]-Theory: A Universal Field Theory of Mind, Body, and Cosmos | An Introduction to the Fractal Thesis | Popular gateway to the programme and its evidence labels. | gateway, Universal Somatic Field, Fractal Thesis, introduction |
 | C2-book-02 | [T]-Theory: Physics | Field Equations of Mind | Physics-facing account of propagators, field equations, and model-derived comparisons. | physics, Green function, field equation, mind, model |
 | C2-book-03 | [T]-Theory: Complex Systems | Scale-Free Dynamics | Complex-systems treatment of scale-free dynamics and cross-domain modelling. | complex systems, scale-free dynamics, criticality, networks |
 | C2-book-04 | [T]-Theory: Mathematics | Dependent Types and the Geometry of Feeling | Mathematical and type-theoretic account of the formal surface. | mathematics, dependent types, Lean 4, geometry, formal methods |
 | C2-book-05 | [T]-Theory: Neuroscience | The Electromagnetic Nervous System | Neuroscience-facing model of nervous-system field coupling, presented as testable hypothesis. | neuroscience, CEMI, nervous system, field model, hypothesis |
-| C2-book-06 | [T]-Theory: Philosophy | Consciousness, Effect, and Proof in the Fractal Programme | Philosophy volume replacing the former consciousness title; treats consciousness claims as interpretive and open unless formally scoped. | philosophy, consciousness, effect, proof, Fractal Programme |
+| C2-book-06 | [T]-Theory: Philosophy | Consciousness, Effect, and Proof in the Fractal Thesis | Philosophy volume replacing the former consciousness title; treats consciousness claims as interpretive and open unless formally scoped. | philosophy, consciousness, effect, proof, Fractal Thesis |
 | C2-book-07 | [T]-Theory: Computing | Verified Emotional Computing | Computing account of formal artefacts, agent models, and affective-state propagation. | computing, agents, formal verification, emotional computing |
 | C2-book-08 | [T]-Theory: Music and the Arts | The Physics of Music and Affect | Music/art account of affect dynamics, entrainment, and creative response. | music, arts, affect dynamics, entrainment, aesthetics |
 | C2-book-09 | [T]-Theory: Trauma | Trauma as Topology | Clinical-psychology-facing account of trauma as model geometry and open clinical hypothesis. | trauma, topology, clinical psychology, attractor, hypothesis |
